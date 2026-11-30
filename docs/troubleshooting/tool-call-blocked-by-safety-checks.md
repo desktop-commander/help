@@ -41,17 +41,14 @@ Check the call before you press Run. ChatGPT checks the call again when you pres
 
 Don't ask the AI to disguise or encode commands to get past the check.
 
-## Help us report it
+## Report it to OpenAI
 
-1. Give the blocked ChatGPT response a thumbs down and describe it as a "suspected false positive security block".
-2. In ChatGPT, use Help › Report a bug, or contact OpenAI support through the Help Center, and save the support case ID if you get one. In Codex, send `/feedback` in that conversation and save the ID it returns.
-3. Email [support@desktopcommander.app](mailto:support@desktopcommander.app) with:
-   - Any feedback ID or OpenAI support case ID, if you got one
-   - What was blocked and what you were trying to do
-   - The exact error, or a cropped screenshot
-   - When it happened, with your time zone
+If you think OpenAI’s safety checks blocked a legitimate tool call, you can report it directly to OpenAI.
 
-If you're comfortable sharing cleaned up tool call details or a link to the conversation, tell us whether we may include them in our report to OpenAI. You don't need to repeat the blocked action.
+1. In ChatGPT, give the blocked response a thumbs down and describe it as a “suspected false positive security block.” You can also contact OpenAI Support through the [Help Center](https://help.openai.com/en/articles/6614161-how-can-i-contact-support).
+2. In Codex, use /feedback in the conversation where the block occurred.
+
+You don’t need to repeat the blocked action to report it.
 
 ## Different messages
 
