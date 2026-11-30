@@ -18,7 +18,7 @@ This message comes from ChatGPT, not from Desktop Commander. OpenAI checks tool 
 
 > This tool call was blocked by OpenAI's safety checks. Please double check what you are sending.
 
-It only happens in OpenAI apps, like ChatGPT. We've reported it to OpenAI and are collecting examples to help them fix false positives, but there is no date for a fix yet.
+It only happens in OpenAI apps, like ChatGPT. We've reported it to OpenAI; there is no date for a fix yet.
 
 ## Review and run the blocked call
 
