@@ -1,5 +1,6 @@
 ---
 title: "How to connect Remote Desktop Commander to Gemini (custom connector)"
+section: "custom-connectors"
 sidebarTitle: "Connecting to Gemini"
 description: "Connect Desktop Commander Remote to Gemini using a custom MCP connector, sign in, connect your computer, and start using its tools."
 order: 99999

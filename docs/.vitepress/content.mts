@@ -19,9 +19,10 @@ export const DOCS = fileURLToPath(new URL('..', import.meta.url))
 
 // Sidebar sections. Each one is a folder in docs/ with an index.md.
 // Getting started is the exception: its page is the home page (docs/index.md).
-// Articles inside a folder show up in the sidebar automatically.
+// Articles default to their folder's section; the section field can override this without changing their URLs.
 export const CATEGORIES: { dir: string; text: string; link?: string }[] = [
   { dir: 'getting-started', text: 'Getting started', link: '/' },
+  { dir: 'custom-connectors', text: 'Custom connectors' },
   { dir: 'devices', text: 'Devices' },
   { dir: 'account-billing', text: 'Account and billing' },
   { dir: 'security-privacy', text: 'Security and privacy' },
@@ -35,6 +36,7 @@ export interface Page {
   file: string // path inside docs/
   title: string
   sidebarTitle: string
+  section: string
   description: string
   order: number
   related: string[]
@@ -56,6 +58,7 @@ export function readPage(file: string, link: string): Page {
     title,
     // Short label for the sidebar. The full question stays the page title.
     sidebarTitle: get('sidebarTitle') ?? title,
+    section: get('section') ?? path.relative(DOCS, path.dirname(file)),
     description: get('description') ?? '',
     order: Number(get('order') ?? 999),
     related: readList(fm, 'related'),
@@ -77,12 +80,15 @@ function readList(fm: string, key: string): string[] {
 
 // The articles of one section, in sidebar order (index.md not included)
 export function sectionArticles(dir: string): Page[] {
-  const folder = path.join(DOCS, dir)
-  if (!fs.existsSync(folder)) return []
-  return fs
-    .readdirSync(folder)
-    .filter((f) => f.endsWith('.md') && f !== 'index.md')
-    .map((f) => readPage(path.join(folder, f), `/${dir}/${f.slice(0, -3)}`))
+  return CATEGORIES.flatMap(({ dir: sourceDir }) => {
+    const folder = path.join(DOCS, sourceDir)
+    if (!fs.existsSync(folder)) return []
+    return fs
+      .readdirSync(folder)
+      .filter((f) => f.endsWith('.md') && f !== 'index.md' && f !== 'README.md')
+      .map((f) => readPage(path.join(folder, f), `/${sourceDir}/${f.slice(0, -3)}`))
+  })
+    .filter((p) => p.section === dir)
     .sort((a, b) => a.order - b.order || a.title.localeCompare(b.title))
 }
 

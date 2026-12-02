@@ -1,5 +1,6 @@
 ---
 title: "How to connect Remote Desktop Commander to Lovable (custom connector)"
+section: "custom-connectors"
 sidebarTitle: "Connecting to Lovable"
 description: "Connect Desktop Commander Remote to Lovable using a custom MCP server to access your computer from Lovable chats."
 order: 100000
