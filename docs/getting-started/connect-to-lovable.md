@@ -19,9 +19,7 @@ Add Remote Desktop Commander to Lovable as a custom MCP server. Then Lovable can
 - A computer to connect: macOS, Windows or Linux
 - Server URL: `https://mcp.desktopcommander.app/mcp`
 
-::: warning
 **Shared workspaces:** if **MCP server** is grayed out, a workspace admin has turned off the **Custom MCP** setting. Ask the admin or owner to turn it on.
-:::
 
 ## Step 1. Open Connectors
 
