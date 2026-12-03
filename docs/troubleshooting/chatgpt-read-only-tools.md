@@ -34,7 +34,7 @@ If the test works, continue your task in the same chat.
 
 1. **Start a new chat** and select Remote Desktop Commander before your first message. One chat can lose the write tools while others keep them.
 2. **Try the other ChatGPT app.** If you use the website, try the desktop app, or the other way around.
-3. **Check the connection.** Your computer shows **Online** at [mcp.desktopcommander.app](https://mcp.desktopcommander.app/), and Desktop Commander is connected in ChatGPT under Settings › Apps › Remote Desktop Commander. If your computer is offline, see [https://desktopcommander.app/help/troubleshooting/remote-cant-find-computer](/troubleshooting/remote-cant-find-computer)
+3. **Check the connection.** Your computer shows **Online** at [mcp.desktopcommander.app](https://mcp.desktopcommander.app/), and Desktop Commander is connected in ChatGPT under Settings › Apps › Remote Desktop Commander. If your computer is offline, see [Why can't Desktop Commander Remote find my computer?](/troubleshooting/remote-cant-find-computer)
 
 Asking again in the same chat rarely helps. If ChatGPT keeps saying the tools are missing, move to a new chat.
 
