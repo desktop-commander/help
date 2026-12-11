@@ -6,6 +6,7 @@ order: 4
 related:
   - /troubleshooting/chatgpt-doesnt-use-desktop-commander
   - /security-privacy/use-safely-limit-access
+  - /troubleshooting/command-not-allowed
 ---
 
 # Why was my tool call blocked by OpenAI's safety checks?
@@ -52,12 +53,12 @@ You don’t need to repeat the blocked action to report it.
 
 ## Different messages
 
-These come from Desktop Commander, not OpenAI, and are caused by your own settings:
+These come from Desktop Commander on your computer, not OpenAI:
 
-- **"Command not allowed"**: the command is on your blocked commands list
+- **"Command not allowed"**: the command matched your blocked commands list, or the command check failed
 - **"Path not allowed"**: the file is outside your allowed folders
 
-These can also appear after you press Run in the review panel. The panel only helps with ChatGPT's block. Your Desktop Commander settings still apply.
+These can also appear after you press Run in the OpenAI-block review panel. Desktop Commander still checks the command on your computer. Eligible device-side blocklist matches may have a separate **Run once** review. See [Why does Desktop Commander say "Command not allowed"?](/troubleshooting/command-not-allowed).
 
 See [How do I use Desktop Commander safely and limit its access?](/security-privacy/use-safely-limit-access) to change them.
 

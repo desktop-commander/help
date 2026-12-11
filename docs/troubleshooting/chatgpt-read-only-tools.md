@@ -41,6 +41,6 @@ Asking again in the same chat rarely helps. If ChatGPT keeps saying the tools ar
 ## Good to know
 
 - **Updating Desktop Commander doesn't change this.** It happens on every version, including the latest, so it isn't fixed by an update or a reinstall.
-- **It isn't a Desktop Commander setting.** Your own limits show different messages: "Path not allowed" means the file is outside your allowed folders, and "Command not allowed" means the command is on your blocked list. See [How do I use Desktop Commander safely and limit its access?](/security-privacy/use-safely-limit-access)
+- **It isn't a Desktop Commander setting.** Your own limits show different messages: "Path not allowed" means the file is outside your allowed folders, and "Command not allowed" means Desktop Commander refused a terminal command during its command check. See [Command not allowed](/troubleshooting/command-not-allowed) and [Safety and access limits](/security-privacy/use-safely-limit-access)
 - **Screen, mouse and browser control aren't part of Desktop Commander.** It works with files and the terminal. If ChatGPT says screenshot, mouse, keyboard or browser tools are missing, that's expected.
 - If ChatGPT doesn't use Desktop Commander at all, see [Why doesn't ChatGPT use Desktop Commander?](/troubleshooting/chatgpt-doesnt-use-desktop-commander). If a tool call was blocked, see [Why was my tool call blocked by OpenAI's safety checks?](/troubleshooting/tool-call-blocked-by-safety-checks)

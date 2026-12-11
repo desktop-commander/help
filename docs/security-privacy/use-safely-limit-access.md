@@ -6,6 +6,7 @@ order: 2
 related:
   - /security-privacy/data-privacy
   - /troubleshooting/tool-call-blocked-by-safety-checks
+  - /troubleshooting/command-not-allowed
 ---
 
 # How do I use Desktop Commander safely and limit its access?
@@ -41,7 +42,7 @@ Desktop Commander comes with a list of commands it refuses to run, including sud
 
 > Add rm and git to Desktop Commander blocked commands
 
-Blocking works by command name, so blocking git blocks every git command.
+Blocking works by command name, so blocking git applies to git commands. If a command is refused, see [Why does Desktop Commander say "Command not allowed"?](/troubleshooting/command-not-allowed) for eligible one-time review, version requirements and troubleshooting.
 
 ## Change settings in the file
 
