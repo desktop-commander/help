@@ -4,6 +4,7 @@ sidebarTitle: "Connect a computer"
 description: "Connect a Windows, Mac or Linux computer to Desktop Commander Remote, keep it online, and stop or remove it when you want."
 order: 1
 related:
+  - /devices/launcher-faq
   - /troubleshooting/remote-cant-find-computer
   - /security-privacy/use-safely-limit-access
 ---
@@ -11,6 +12,8 @@ related:
 # How do I connect a computer to Desktop Commander Remote?
 
 Run one setup command on the computer, verify it in your browser, and keep the terminal open. This article is for Desktop Commander Remote, which you use from ChatGPT, Claude on the web or another web app.
+
+Prefer background operation without an open terminal? See the [Launcher beta FAQ](/devices/launcher-faq). This article describes the terminal setup.
 
 ## Before you start
 
