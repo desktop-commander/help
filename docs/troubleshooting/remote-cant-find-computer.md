@@ -5,6 +5,7 @@ description: "For Desktop Commander Remote: your computer shows as offline, isn'
 order: 1
 related:
   - /devices/connect-computer
+  - /devices/launcher-faq
   - /troubleshooting/usage-limit-after-upgrading
   - /account-billing/multiple-ai-accounts
 ---
@@ -17,10 +18,12 @@ There are two usual reasons: Desktop Commander isn't running on your computer ri
 
 ## Your computer shows as Offline
 
+If you use Launcher instead of the terminal agent, open its tray or menu bar icon, check **Device**, and see the [Launcher beta FAQ](/devices/launcher-faq) for startup and recovery steps. The steps below describe the terminal agent.
+
 The dashboard at [mcp.desktopcommander.app](https://mcp.desktopcommander.app/) shows Offline, or the AI says "No Desktop Commander device is currently online". Your computer is connected to your account, but Desktop Commander isn't running on it right now.
 
 1. Make sure the computer is on and connected to the internet.
-2. Find the terminal window where you started Desktop Commander. If you closed it, pressed Ctrl+C, restarted the computer or it went to sleep, the connection stopped. Desktop Commander Remote doesn't start again by itself after a restart.
+2. Find the terminal window where you started Desktop Commander. If you closed it, pressed Ctrl+C, restarted the computer or it went to sleep, the connection stopped. The terminal agent does not start again by itself after a restart unless you have configured automatic startup.
 3. Run the same setup command again. On Windows, if you created the **Desktop Commander Remote** shortcut during setup, double click it instead. You usually don't need to verify the computer again.
 4. Wait until the terminal shows **Device ready**, then try again in the chat.
 
