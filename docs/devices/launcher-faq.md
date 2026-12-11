@@ -11,7 +11,9 @@ related:
 
 # Desktop Commander Launcher: frequently asked questions
 
-Launcher runs Desktop Commander Remote in the background, without an open terminal window. It gives you a Windows tray icon or a macOS menu bar icon, starts at operating system sign-in, and manages connection and updates.
+Desktop Commander Launcher is a desktop application that installs and runs Desktop Commander Remote as a managed background service, without needing an open terminal window. It registers for automatic startup, so it starts again when you sign into your operating system after a restart.
+
+Launcher automatically updates Desktop Commander Remote to supported versions, helping keep your computer compatible with our servers as we update them. You can manage the connection through the Windows tray icon or macOS menu bar icon.
 
 ::: info Early access
 This guide describes the v0.1.31 beta. Some behavior may change before general availability. Test on a machine you can access independently, especially if you rely on Desktop Commander for remote access or long-running work.
@@ -85,7 +87,7 @@ Launcher needs network connectivity to check the required Remote MCP version and
 
 Once the network is available, open **Device** and choose **Restart** if Launcher has failed or has not recovered. If it still cannot connect, check the device dashboard and follow [Computer offline or missing](/troubleshooting/remote-cant-find-computer).
 
-If you can reproduce this behavior, please send us the time, versions and sanitized diagnostic report. We are investigating recovery in this situation.
+We are investigating recovery in this situation.
 
 ## Will automatic updates interrupt my work? Can I pause updates?
 
@@ -101,7 +103,7 @@ For important long-running jobs, use a test machine where an unexpected interrup
 
 Starting the tray or menu bar application is separate from preparing and connecting Remote MCP. First startup may need to resolve the required agent version and install its runtime package. Allow the connection to finish before sending commands. A yellow indicator means it is connecting; green means connected; red means stopped or failed.
 
-If the connection does not complete, check that internet access is available and use **Device** to restart it. For persistent failures, generate a report.
+If the connection does not complete, check that internet access is available and use **Device** to restart it.
 
 ## What should I test during the beta?
 
@@ -116,11 +118,3 @@ Use a non-critical computer or a disposable test environment with independent ac
 - Connection stability during normal work.
 
 A short report about what worked and what did not is useful. For failures, include your operating system, Launcher and Remote MCP versions, approximate time, reproduction steps and relevant sanitized logs.
-
-## How do I report a problem?
-
-Open Launcher **Settings** and choose **Generate report**. You can save the diagnostic report or send it to support. Review any information you share and remove sensitive details.
-
-Contact [support@desktopcommander.app](mailto:support@desktopcommander.app) or reply to your beta invitation.
-
-If a command is blocked by a security restriction, keep the restriction enabled. Share a sanitized reproduction and the Remote MCP version rather than disabling protection. See [Tool call blocked by safety checks](/troubleshooting/tool-call-blocked-by-safety-checks).
