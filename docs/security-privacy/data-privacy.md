@@ -60,8 +60,10 @@ Desktop Commander keeps a log of tool calls on the computer where they ran, in t
 - **Remove a computer:** revoke it on [mcp.desktopcommander.app](https://mcp.desktopcommander.app/)
 - **Delete your Desktop Commander Remote account:** email [support@desktopcommander.app](mailto:support@desktopcommander.app). We delete your data within 30 days, unless the law requires us to keep it
 - **Desktop Commander (local MCP):** uninstall it and delete the `.claude-server-commander` folder in your home folder
+- **Projects saved with Context Commander:** download or delete them on [mcp.desktopcommander.app](https://mcp.desktopcommander.app/). See [How do I manage my saved projects and connected AI apps?](/context-commander/saved-projects-and-connected-apps)
 
 ## Privacy policies
 
 - [Desktop Commander Remote privacy policy](https://legal.desktopcommander.app/#/remote_privacy_policy)
 - [Desktop Commander (local MCP) privacy policy](https://legal.desktopcommander.app/#/privacy_desktop_commander_mcp)
+- [Context Commander privacy policy](https://legal.desktopcommander.app/context_privacy_policy.html)

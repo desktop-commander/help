@@ -33,6 +33,8 @@ Both versions have the same core tools:
 
 With Desktop Commander Remote you can also connect several computers and servers to one account.
 
+The same account also works with Context Commander. It keeps your ongoing projects, so a new chat or another AI app can continue where you stopped. It needs no computer. See [What is Context Commander?](/context-commander/what-is-context-commander)
+
 ## Install Desktop Commander Remote
 
 For ChatGPT, Claude and other web apps.

@@ -19,6 +19,7 @@ const ABOUT =
   'Desktop Commander gives AI apps access to your computer: files, terminal commands and search. ' +
   'Desktop Commander Remote connects ChatGPT, Claude and other AI apps to your computers and servers. ' +
   'Desktop Commander (local MCP) is free and open source and runs on your computer inside Claude Desktop, Claude Code, Cursor and other MCP clients. ' +
+  'Context Commander uses the same account and keeps ongoing projects, so a new chat or another AI app can continue them. ' +
   'Every page below is also available as Markdown.'
 
 export function writeLlmsFiles(outDir: string) {
