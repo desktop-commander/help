@@ -14,7 +14,7 @@ export const HELP_ORIGIN = process.env.HELP_ORIGIN || SITE
 export const IS_TEST_COPY = HELP_ORIGIN !== SITE
 export const SITE_TITLE = 'Desktop Commander Help'
 export const SITE_DESCRIPTION =
-  'Help center for Desktop Commander, Remote MCP and the local MCP server: setup, devices, billing, security and troubleshooting.'
+  'Help center for Desktop Commander, Remote MCP, the local MCP server and Context Commander: setup, devices, billing, security and troubleshooting.'
 export const DOCS = fileURLToPath(new URL('..', import.meta.url))
 
 // Sidebar sections. Each one is a folder in docs/ with an index.md.
@@ -22,6 +22,7 @@ export const DOCS = fileURLToPath(new URL('..', import.meta.url))
 // Articles default to their folder's section; the section field can override this without changing their URLs.
 export const CATEGORIES: { dir: string; text: string; link?: string }[] = [
   { dir: 'getting-started', text: 'Getting started', link: '/' },
+  { dir: 'context-commander', text: 'Context Commander' },
   { dir: 'custom-connectors', text: 'Custom connectors' },
   { dir: 'devices', text: 'Devices' },
   { dir: 'account-billing', text: 'Account and billing' },
