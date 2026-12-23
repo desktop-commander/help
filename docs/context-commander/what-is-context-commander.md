@@ -49,7 +49,7 @@ No. Context Commander calls don't count toward your Desktop Commander [monthly t
 
 ## Which AI apps can use it?
 
-- **ChatGPT.** Context Commander is in ChatGPT's app directory.
+- **ChatGPT.** Context Commander is in ChatGPT's Plugin Directory.
 - **Claude.** Add it as a custom connector.
 - **Other AI apps.** Any app that supports remote MCP connectors with sign-in.
 
