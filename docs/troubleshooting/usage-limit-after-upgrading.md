@@ -25,7 +25,7 @@ If you really are on the free plan, that advice is right. If you paid for Pro, r
 
 ## 1. Check which account has Pro
 
-Sign in at [mcp.desktopcommander.app](https://mcp.desktopcommander.app/) with the email you used when you upgraded, and open **Plan & billing**. It should show Pro.
+Sign in with the email you used when you upgraded and open [Plan & Billing](https://mcp.desktopcommander.app/billing). It should show **Pro**. You won't see [Usage on Pro](/account-billing/plans-and-tool-call-limits#where-did-usage-go-on-pro) because tool calls are unlimited.
 
 If none of your emails shows Pro, [contact support](/support/).
 
@@ -50,7 +50,7 @@ Do these in order.
 
 Can't sign in to the old account? Instead of step 1, press Ctrl+C in the terminal and run `npx @wonderwhy-er/desktop-commander@latest remote --logout` (on Windows, `npx.cmd` instead of `npx`). Then continue with step 2.
 
-The same steps are in your dashboard under [Plan & billing](https://mcp.desktopcommander.app/billing#one-account).
+The same steps are in your dashboard under [Plan & Billing](https://mcp.desktopcommander.app/billing#one-account).
 
 ## How to avoid this
 
