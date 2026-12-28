@@ -22,12 +22,6 @@ Desktop Commander Remote has a Free plan and a Pro plan.
 
 Your Desktop Commander plan is separate from your ChatGPT or Claude subscription. You keep using your AI app as usual, and Desktop Commander handles the connection to your computer.
 
-## Where did Usage go on Pro?
-
-Pro includes unlimited tool calls, so the dashboard no longer shows the **Usage** page or the tool call counter in the sidebar. An old link to **Usage** opens **Devices**. You can confirm your plan under [Plan & Billing](https://mcp.desktopcommander.app/billing).
-
-If you used the counter to check on a chat, **Online** in **Devices** means your computer is connected. It doesn't tell you whether the chat is still sending tool calls.
-
 ## What counts as a tool call
 
 Every time the AI does something on your computer, such as reading a file, running a command or searching a folder, that is one tool call. A big task can take hundreds of them.
@@ -45,6 +39,12 @@ You can also ask in chat, "How much Desktop Commander usage do I have left?"
 - You'll see a warning in chat when you've used 80% of your monthly limit
 - At the limit, tool calls pause until the next reset or until you upgrade
 - Your usage resets on the 1st of every month at 00:00 UTC
+
+## Why can't I see Usage in my dashboard on the Pro plan? {#where-did-usage-go-on-pro}
+
+Pro includes unlimited tool calls, so the dashboard no longer shows the **Usage** page or the tool call counter in the sidebar. An old link to **Usage** opens **Devices**. You can confirm your plan under [Plan & Billing](https://mcp.desktopcommander.app/billing).
+
+If you used the counter to check on a chat, **Online** in **Devices** means your computer is connected. It doesn't tell you whether the chat is still sending tool calls.
 
 ## Upgrade to Pro
 
