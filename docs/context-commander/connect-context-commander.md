@@ -67,7 +67,7 @@ ChatGPT uses Context Commander on its own more often when you mention that the w
 
 - The AI confirms that it saved the project.
 - At [mcp.desktopcommander.app](https://mcp.desktopcommander.app/), the **Context Commander** page lists the project under recent projects.
-- Under **Settings** › **Connected AI apps**, your AI app is listed in the Context Commander section.
+- Under **Settings** › **Connected AI apps**, your AI app is listed for Context Commander.
 
 ## If it didn't work
 
