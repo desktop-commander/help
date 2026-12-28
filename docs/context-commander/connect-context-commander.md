@@ -22,10 +22,9 @@ Context Commander keeps your ongoing projects, so a new chat or another AI app c
 
 ## ChatGPT
 
-1. Open [ChatGPT's Plugin Directory](https://chatgpt.com/plugins) and search for **Context Commander**.
-2. Open Context Commander and connect it.
-3. On the sign-in page, click **Continue with Google** or **Continue with email**. Use your Desktop Commander account. If you're new, create your account there and click **Continue to Context Commander**.
-4. ChatGPT opens again with Context Commander connected.
+1. Open [Context Commander in ChatGPT](https://chatgpt.com/plugins/plugin_asdk_app_6b17f7e2dae8819196dbe5c1809802cc) and connect it.
+2. On the sign-in page, click **Continue with Google** or **Continue with email**. Use your Desktop Commander account. If you're new, create your account there and click **Continue to Context Commander**.
+3. ChatGPT opens again with Context Commander connected.
 
 You can manage it later in ChatGPT under Settings › Apps › Context Commander.
 
