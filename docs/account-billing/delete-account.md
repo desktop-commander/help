@@ -43,6 +43,8 @@ After that, it is deleted in accordance with our Privacy Policy and applicable l
 
 If there is anything you need to keep, save it before requesting account deletion.
 
+Deleting your account also deletes every project you saved with Context Commander. To keep them, download them first, as described in [How do I manage my saved projects and connected AI apps?](/context-commander/saved-projects-and-connected-apps)
+
 ## How long does deletion take?
 
 Send your request to [support@desktopcommander.app](mailto:support@desktopcommander.app). The support team will confirm the request and handle the deletion based on the status of your account.
