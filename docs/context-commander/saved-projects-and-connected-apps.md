@@ -38,7 +38,7 @@ Click **Download my data**. You get one JSON file, `context-commander-export.jso
 ## Disconnect an AI app
 
 1. At [mcp.desktopcommander.app](https://mcp.desktopcommander.app/), open **Settings** › **Connected AI apps**.
-2. In the Context Commander section, click **Disconnect** next to the app and confirm.
+2. Click **Disconnect** next to the app listed for Context Commander, then confirm.
 
 The app can no longer read or save your projects. Your saved projects stay. If the same app also uses Desktop Commander, that connection stays as it is. Disconnecting an app from Desktop Commander leaves its Context Commander connection as it is too.
 
